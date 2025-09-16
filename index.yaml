@@ -1,0 +1,18 @@
+apiVersion: v1
+entries:
+  docmost:
+  - apiVersion: v2
+    appVersion: 0.23.1
+    created: "2025-09-16T17:52:36.547454+08:00"
+    description: 'Docmost is an open-source collaborative wiki and documentation software.
+      It is an open-source alternative to Confluence and Notion. '
+    digest: 0c1aa6c9e9a0f38a86a4e0d181d5aa0c3eedfb5a27960c9bd0c17faeb4024deb
+    home: https://docmost.com/
+    name: docmost
+    sources:
+    - https://github.com/docmost/docmost
+    type: application
+    urls:
+    - https://ZLightningZAP.github.io/docmost_helm/docmost-0.4.0.tgz
+    version: 0.4.0
+generated: "2025-09-16T17:52:36.54659+08:00"
